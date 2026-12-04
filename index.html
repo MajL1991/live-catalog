@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#e6eee0">
+  <meta name="description" content="Оптовый каталог «LIVE» для магазинов. Укажите количество товаров и проверьте сумму заказа.">
+  <meta name="robots" content="noindex, nofollow, noimageindex">
+  <title>LIVE — каталог для магазинов</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./catalog.js" defer></script>
+  <script src="./ordering.js" defer></script>
+  <script src="./app.js" defer></script>
+  <script src="./share-qr.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#catalog">К каталогу</a>
+  <header class="top" id="home">
+    <div class="shell top-inner">
+      <button type="button" class="brand brand-trigger" data-qr-brand aria-haspopup="dialog" aria-label="LIVE. QR-код сайта" aria-description="На сенсорном экране нажмите дважды">
+        <span class="brand-mark" aria-hidden="true"></span><span>LIVE</span>
+      </button>
+      <span class="top-caption">Оптовый каталог</span>
+      <nav class="main-nav" aria-label="Разделы сайта">
+        <button class="plain" type="button" data-help>Как заказать</button>
+      </nav>
+      <button class="top-cart" type="button" data-open-cart>
+        <span class="bag-icon" aria-hidden="true"></span><span>Корзина</span><span class="cart-count" data-count>0</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="catalog">
+    <div class="cover">
+      <div class="shell cover-inner">
+        <h1>Каталог</h1>
+      </div>
+    </div>
+
+    <div class="shell catalog">
+      <div class="catalog-top">
+        <div class="search">
+          <span class="search-icon" aria-hidden="true"></span>
+          <label class="sr-only" for="query">Поиск по каталогу</label>
+          <input type="search" id="query" placeholder="Найти товар" autocomplete="off">
+          <button type="button" class="search-clear" id="query-clear" aria-label="Очистить поиск" hidden>×</button>
+        </div>
+        <div class="filters" id="filters" role="group" aria-label="Категории товаров"></div>
+      </div>
+      <div class="catalog-status">
+        <p class="results" id="results" aria-live="polite"></p>
+        <p class="demo-note" id="demo-note" hidden>Демо-товары и цены</p>
+      </div>
+      <div id="grid" class="product-grid"></div>
+      <noscript><p>Включите JavaScript, чтобы открыть каталог и собрать заказ.</p></noscript>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="shell footer-inner">
+      <a class="brand footer-brand" href="#home">
+        <span class="brand-mark" aria-hidden="true"></span><span>LIVE</span>
+      </a>
+      <button class="plain" type="button" data-help>Как заказать</button>
+    </div>
+  </footer>
+
+  <button class="mobile-cart button" type="button" data-open-cart id="mobile-cart">
+    <span class="mobile-cart-name"><span class="bag-icon" aria-hidden="true"></span>Корзина</span>
+    <span class="mobile-positions" data-positions>0 позиций</span>
+    <strong data-total>0 сом</strong>
+  </button>
+
+  <dialog id="cart-dialog" class="cart-dialog" aria-labelledby="cart-title">
+    <div class="drawer">
+      <header class="drawer-head">
+        <h2 id="cart-title">Корзина</h2>
+        <button type="button" class="icon-button" aria-label="Закрыть корзину" data-close-cart>×</button>
+      </header>
+      <div class="drawer-stage" id="cart-stage"></div>
+    </div>
+  </dialog>
+
+  <dialog class="help-dialog" id="help-dialog" aria-labelledby="help-title">
+    <div class="help-inner">
+      <div class="drawer-head">
+        <h2 id="help-title">Как заказать</h2>
+        <button type="button" class="icon-button" data-close-help aria-label="Закрыть">×</button>
+      </div>
+      <ol>
+        <li>Укажите количество в карточке товара. Товар сразу появится в корзине.</li>
+        <li>Оптовая цена применяется автоматически при достижении порога в карточке.</li>
+        <li id="help-final"></li>
+      </ol>
+      <button type="button" class="button primary full" data-close-help>К каталогу</button>
+    </div>
+  </dialog>
+  <dialog class="help-dialog qr-dialog" id="site-qr-dialog" aria-labelledby="site-qr-title">
+    <div class="help-inner">
+      <header class="drawer-head">
+        <h2 id="site-qr-title">QR-код каталога</h2>
+        <button type="button" class="icon-button" aria-label="Закрыть QR-код" data-qr-dismiss>×</button>
+      </header>
+      <div class="qr-body">
+        <img src="./images/kosmos-qr.png" class="qr-image" width="492" height="492" alt="QR-код ссылки на каталог «LIVE»">
+        <a class="qr-link" id="site-qr-link" href="https://kosmos-opt-catalog.aloftcrocus8.chatgpt.site" target="_blank" rel="noopener noreferrer">kosmos-opt-catalog.aloftcrocus8.chatgpt.site</a>
+        <div class="qr-actions">
+          <button class="button primary" type="button" data-qr-copy>Скопировать ссылку</button>
+          <a class="button secondary" href="./images/kosmos-qr.png" download="live-qr.png">Скачать QR</a>
+        </div>
+        <p class="qr-status" role="status" data-qr-status></p>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
