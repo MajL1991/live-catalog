@@ -18,10 +18,11 @@
     }
     const ids = new Set();
     for (const item of catalog.products) {
+      const hasPrice = positiveInteger(item.retail) && item.retail <= 1_000_000_000;
       if (typeof item.id !== "string" || !validKey.test(item.id) || ids.has(item.id) || !categories.has(item.category) || !item.name?.trim() ||
-          !item.unit?.trim() || !positiveInteger(item.retail) || item.retail > 1_000_000_000) throw new Error("Invalid product");
+          !item.unit?.trim() || (!hasPrice && item.retail !== null)) throw new Error("Invalid product");
       const wholesale = item.wholesale;
-      if (wholesale && (!positiveInteger(wholesale.price) || wholesale.price >= item.retail ||
+      if (wholesale && (!hasPrice || !positiveInteger(wholesale.price) || wholesale.price >= item.retail ||
           !positiveInteger(wholesale.from) || wholesale.from > MAX_QUANTITY)) throw new Error("Invalid wholesale rule");
       ids.add(item.id);
     }
@@ -37,7 +38,8 @@
     const cart = new Map();
     if (raw === null || typeof raw !== "object" || Array.isArray(raw)) return cart;
     for (const [id, count] of Object.entries(raw)) {
-      if (products.has(id) && positiveInteger(count) && count <= MAX_QUANTITY) cart.set(id, count);
+      const item = products.get(id);
+      if (item && item.retail !== null && positiveInteger(count) && count <= MAX_QUANTITY) cart.set(id, count);
     }
     return cart;
   }
@@ -48,7 +50,7 @@
     let savings = 0;
     for (const [id, count] of cart) {
       const item = products.get(id);
-      if (!item || !positiveInteger(count) || count > MAX_QUANTITY) continue;
+      if (!item || item.retail === null || !positiveInteger(count) || count > MAX_QUANTITY) continue;
       const price = unitPrice(item, count);
       const lineSum = price * count;
       sum += lineSum;

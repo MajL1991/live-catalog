@@ -50,13 +50,14 @@
 
   function cardMarkup(item) {
     const image = assetPattern.test(item.image || "") ? "./images/" + encodeURIComponent(item.image) : "";
+    const orderable = item.retail !== null;
     return '<article class="product" data-card="' + item.id + '">' +
-      '<figure class="product-picture"><span class="image-empty"' + (image ? " hidden" : "") + '>Фото</span>' +
+      '<figure class="product-picture"><span class="image-empty"' + (image ? " hidden" : "") + '>Нет фото</span>' +
       (image ? '<img src="' + image + '" alt="" loading="lazy" width="320" height="240">' : "") + '</figure>' +
       '<div class="product-body"><h3>' + text(item.name) + '</h3>' +
-      '<div class="price"><strong data-card-price></strong><span>' + text("/ " + item.unit) + '</span></div>' +
-      '<p class="deal" data-deal></p><div class="product-actions">' + stepper(item, 0, "catalog") +
-      '</div></div></article>';
+      '<div class="price"><strong data-card-price></strong>' + (orderable ? '<span>' + text("/ " + item.unit) + '</span>' : "") + '</div>' +
+      (orderable ? '<p class="deal" data-deal></p><div class="product-actions">' + stepper(item, 0, "catalog") + '</div>' : '') +
+      '</div></article>';
   }
 
   grid.addEventListener("error", (event) => {
@@ -93,12 +94,17 @@
   function refreshCard(id, syncInput = true) {
     const item = items.get(id);
     const card = cards.get(id);
+    const priceLabel = $("[data-card-price]", card);
+    if (item.retail === null) {
+      priceLabel.textContent = "Цена уточняется";
+      return;
+    }
     const count = cart.get(id) || 0;
     const price = unitPrice(item, count);
     if (syncInput) $("[data-qty]", card).value = count;
     const deal = $("[data-deal]", card);
     card.classList.toggle("is-wholesale", price < item.retail);
-    $("[data-card-price]", card).textContent = money(price);
+    priceLabel.textContent = money(price);
     if (!item.wholesale) {
       deal.textContent = "";
     } else {
@@ -122,7 +128,8 @@
   }
 
   function setCart(id, count, syncInput = true) {
-    if (!items.has(id)) return;
+    const item = items.get(id);
+    if (!item || item.retail === null) return;
     if (count === 0) cart.delete(id);
     else cart.set(id, quantity(count));
     try { localStorage.setItem(storageKey, JSON.stringify(Object.fromEntries(cart))); }
