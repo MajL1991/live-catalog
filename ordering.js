@@ -61,7 +61,7 @@
   }
 
   function orderText(customer, summary, demo) {
-    const text = [demo ? "ПРОБНЫЙ ЗАКАЗ · LIVE" : "ЗАКАЗ · LIVE", "", "Магазин: " + customer.shop, "Телефон: " + customer.phone];
+    const text = [demo ? "ПРОБНЫЙ ЗАКАЗ · LIVE" : "ЗАКАЗ · LIVE", "", "Магазин: " + customer.shop];
     if (customer.address) text.push("Адрес: " + customer.address);
     text.push("", ...summary.lines.map(({item,count,price,lineSum}, i) =>
       (i + 1) + ". " + item.name + " — " + count + " " + item.unit + " × " + money(price) + " = " + money(lineSum)),

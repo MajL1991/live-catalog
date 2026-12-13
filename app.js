@@ -28,7 +28,7 @@
   const validWhatsapp = /^\d{7,15}$/.test(catalog.whatsapp) ? catalog.whatsapp : "";
 
   let selection = "all";
-  let customer = { shop: "", phone: "", address: "", comment: "" };
+  let customer = { shop: "", address: "", comment: "" };
   let cart = new Map();
   try { cart = ordering.restoreCart(JSON.parse(localStorage.getItem(storageKey)), items); }
   catch { /* Storage can be unavailable in a private browser. */ }
@@ -216,7 +216,6 @@
     cartStage.innerHTML =
       '<button class="button secondary back" type="button" data-back-cart>К корзине</button>' +
       '<form class="order-form"><label class="field">Название магазина<input name="shop" type="text" autocomplete="organization" required maxlength="80"></label>' +
-      '<label class="field">Телефон<input name="phone" type="tel" autocomplete="tel" required maxlength="24" placeholder="+996"></label>' +
       '<label class="field">Адрес <span class="optional">по желанию</span><input name="address" type="text" autocomplete="street-address" maxlength="200"></label>' +
       '<label class="field">Комментарий <span class="optional">по желанию</span><textarea name="comment" rows="2" maxlength="250"></textarea></label>' +
       (catalog.demo ? '<p class="checkout-note">Пробный заказ. Для проверки можно ввести вымышленные данные.</p>' : '') +
@@ -341,16 +340,9 @@
     event.preventDefault();
     rememberForm();
     const shopInput = event.target.elements.namedItem("shop");
-    const phoneInput = event.target.elements.namedItem("phone");
     if (!customer.shop) {
       shopInput.setCustomValidity("Укажите название магазина.");
       shopInput.reportValidity();
-      return;
-    }
-    const digitCount = customer.phone.replace(/\D/g, "").length;
-    if (digitCount < 7 || digitCount > 15) {
-      phoneInput.setCustomValidity("Введите номер телефона с кодом города или страны.");
-      phoneInput.reportValidity();
       return;
     }
     renderReview();
