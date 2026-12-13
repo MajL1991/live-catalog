@@ -442,7 +442,8 @@ const KOSMOS_CATALOG = {
       "name": "Карандаши, 6 шт.",
       "sku": "392 Карандаш 6шт",
       "unit": "уп.",
-      "retail": 12000
+      "retail": 12000,
+      "image": "l-392-8dfa1d12.webp"
     },
     {
       "id": "393",
@@ -450,7 +451,8 @@ const KOSMOS_CATALOG = {
       "name": "Карандаши, 12 шт.",
       "sku": "393 карандаш 12",
       "unit": "уп.",
-      "retail": 24000
+      "retail": 24000,
+      "image": "l-393-d52219e7.webp"
     },
     {
       "id": "300",
@@ -649,7 +651,8 @@ const KOSMOS_CATALOG = {
       "name": "Ложка",
       "sku": "414 Ложка",
       "unit": "уп.",
-      "retail": 5000
+      "retail": 5000,
+      "image": "l-414-06732b93.webp"
     },
     {
       "id": "415",
@@ -657,7 +660,8 @@ const KOSMOS_CATALOG = {
       "name": "Вилка",
       "sku": "415 вилка",
       "unit": "уп.",
-      "retail": 5000
+      "retail": 5000,
+      "image": "l-415-7b563107.webp"
     },
     {
       "id": "270",
@@ -669,7 +673,8 @@ const KOSMOS_CATALOG = {
       "wholesale": {
         "price": 3800,
         "from": 20
-      }
+      },
+      "image": "l-416-21dc4209.webp"
     },
     {
       "id": "269",
@@ -685,7 +690,8 @@ const KOSMOS_CATALOG = {
       "name": "Трубочка",
       "sku": "418 Трубочка",
       "unit": "шт.",
-      "retail": 7000
+      "retail": 7000,
+      "image": "l-418-663a7ae4.webp"
     },
     {
       "id": "168",
@@ -697,7 +703,8 @@ const KOSMOS_CATALOG = {
       "wholesale": {
         "price": 12800,
         "from": 10
-      }
+      },
+      "image": "l-419-bbde0da2.webp"
     },
     {
       "id": "208",
@@ -762,7 +769,8 @@ const KOSMOS_CATALOG = {
       "name": "Али Баба",
       "sku": "425 Али баба",
       "unit": "шт.",
-      "retail": 7500
+      "retail": 7500,
+      "image": "l-425-54d6616f.webp"
     },
     {
       "id": "132",
@@ -857,7 +865,8 @@ const KOSMOS_CATALOG = {
       "wholesale": {
         "price": 13500,
         "from": 10
-      }
+      },
+      "image": "l-434-e1746991.webp"
     },
     {
       "id": "214",
@@ -865,7 +874,8 @@ const KOSMOS_CATALOG = {
       "name": "Торгиз",
       "sku": "435 торгиз",
       "unit": "шт.",
-      "retail": 3000
+      "retail": 3000,
+      "image": "l-435-6f37f9ba.webp"
     },
     {
       "id": "242",
@@ -895,7 +905,8 @@ const KOSMOS_CATALOG = {
       "name": "Трикс Апельсин",
       "sku": "438 Трикс Апельсин",
       "unit": "уп.",
-      "retail": 15000
+      "retail": 15000,
+      "image": "l-438-a6e0a085.webp"
     },
     {
       "id": "289",
@@ -903,7 +914,8 @@ const KOSMOS_CATALOG = {
       "name": "Трикс Коктейль",
       "sku": "439 Трикс коктейль",
       "unit": "уп.",
-      "retail": 15000
+      "retail": 15000,
+      "image": "l-439-761c8aa9.webp"
     },
     {
       "id": "286",
@@ -933,7 +945,8 @@ const KOSMOS_CATALOG = {
       "wholesale": {
         "price": 14500,
         "from": 2
-      }
+      },
+      "image": "l-442-3263373f.webp"
     },
     {
       "id": "287",
@@ -1004,7 +1017,8 @@ const KOSMOS_CATALOG = {
       "name": "Стрейч-плёнка",
       "sku": "450 Стрейч",
       "unit": "шт.",
-      "retail": 9000
+      "retail": 9000,
+      "image": "l-450-b6b535f6.webp"
     },
     {
       "id": "117",
@@ -1232,7 +1246,8 @@ const KOSMOS_CATALOG = {
       "name": "Скотч 40-200",
       "sku": "472 Скоч 40-200",
       "unit": "уп.",
-      "retail": 66000
+      "retail": 66000,
+      "image": "l-472-57d9bc42.webp"
     },
     {
       "id": "153",
@@ -1258,7 +1273,8 @@ const KOSMOS_CATALOG = {
       "name": "Клей от мух",
       "sku": "475 муха клей",
       "unit": "шт.",
-      "retail": 14500
+      "retail": 14500,
+      "image": "l-475-88a6ddcc.webp"
     },
     {
       "id": "211",
@@ -1297,7 +1313,8 @@ const KOSMOS_CATALOG = {
       "name": "Малыш",
       "sku": "479 Малыш",
       "unit": "шт.",
-      "retail": 11000
+      "retail": 11000,
+      "image": "l-479-2184c922.webp"
     },
     {
       "id": "278",
@@ -1434,7 +1451,8 @@ const KOSMOS_CATALOG = {
       "name": "Тряпка «Дельфин»",
       "sku": "493 Тряпка дельфин",
       "unit": "шт.",
-      "retail": 6000
+      "retail": 6000,
+      "image": "l-493-7847e168.webp"
     },
     {
       "id": "161",
@@ -1442,7 +1460,8 @@ const KOSMOS_CATALOG = {
       "name": "Тряпка «Кенгуру»",
       "sku": "494 Тряпка кенгуру",
       "unit": "шт.",
-      "retail": 9000
+      "retail": 9000,
+      "image": "l-494-cf9a2afc.webp"
     },
     {
       "id": "295",
@@ -1450,7 +1469,8 @@ const KOSMOS_CATALOG = {
       "name": "Тряпка «Мила»",
       "sku": "495 тряпка мила",
       "unit": "шт.",
-      "retail": 12000
+      "retail": 12000,
+      "image": "l-495-b8e50ce4.webp"
     },
     {
       "id": "293",
@@ -1458,7 +1478,8 @@ const KOSMOS_CATALOG = {
       "name": "Тряпка 2 × 2",
       "sku": "496 Тряпка 2х2",
       "unit": "шт.",
-      "retail": 18000
+      "retail": 18000,
+      "image": "l-496-7d8f2b88.webp"
     },
     {
       "id": "237",
@@ -1495,7 +1516,8 @@ const KOSMOS_CATALOG = {
       "wholesale": {
         "price": 40000,
         "from": 2
-      }
+      },
+      "image": "l-499-e7d41751.webp"
     },
     {
       "id": "179",
@@ -1507,7 +1529,8 @@ const KOSMOS_CATALOG = {
       "wholesale": {
         "price": 30000,
         "from": 2
-      }
+      },
+      "image": "l-500-2fa34f88.webp"
     },
     {
       "id": "180",
@@ -1567,7 +1590,8 @@ const KOSMOS_CATALOG = {
       "name": "Газовая горелка",
       "sku": "506 Газ горелка",
       "unit": "шт.",
-      "retail": 9000
+      "retail": 9000,
+      "image": "l-506-2ffdc7ce.webp"
     },
     {
       "id": "80",
@@ -1684,7 +1708,8 @@ const KOSMOS_CATALOG = {
       "name": "Суба клей",
       "sku": "518 Суба клей",
       "unit": "шт.",
-      "retail": 750
+      "retail": 750,
+      "image": "l-518-f4f528ae.webp"
     },
     {
       "id": "259",
@@ -1834,7 +1859,8 @@ const KOSMOS_CATALOG = {
       "name": "Лампочка 10 Вт",
       "sku": "535 10 ват",
       "unit": "уп.",
-      "retail": 50000
+      "retail": 50000,
+      "image": "l-535-2c7c829e.webp"
     },
     {
       "id": "5",
@@ -1974,7 +2000,8 @@ const KOSMOS_CATALOG = {
       "wholesale": {
         "price": 13000,
         "from": 5
-      }
+      },
+      "image": "l-549-c5c58098.webp"
     },
     {
       "id": "195",
@@ -2031,7 +2058,8 @@ const KOSMOS_CATALOG = {
       "name": "Ширибом квадратный",
       "sku": "555 ширибом квадрат",
       "unit": "шт.",
-      "retail": 750
+      "retail": 750,
+      "image": "l-555-1787d5b3.webp"
     },
     {
       "id": "178",
@@ -2132,7 +2160,8 @@ const KOSMOS_CATALOG = {
       "name": "Лук",
       "sku": "566 Лук",
       "unit": "шт.",
-      "retail": 7500
+      "retail": 7500,
+      "image": "l-566-216a7f03.webp"
     },
     {
       "id": "45",
@@ -2148,7 +2177,8 @@ const KOSMOS_CATALOG = {
       "name": "Набор «Доктор»",
       "sku": "568 доктор",
       "unit": "шт.",
-      "retail": 13000
+      "retail": 13000,
+      "image": "l-568-b02ac57b.webp"
     },
     {
       "id": "569",
@@ -2186,7 +2216,8 @@ const KOSMOS_CATALOG = {
       "name": "Машинка",
       "sku": "572 машинка",
       "unit": "шт.",
-      "retail": 2500
+      "retail": 2500,
+      "image": "l-572-d13b4815.webp"
     },
     {
       "id": "125",
@@ -2354,7 +2385,8 @@ const KOSMOS_CATALOG = {
       "name": "Наушники P9 Max",
       "sku": "590 п9 макс",
       "unit": "шт.",
-      "retail": 35000
+      "retail": 35000,
+      "image": "l-590-47a79f33.webp"
     },
     {
       "id": "65",
@@ -2389,7 +2421,8 @@ const KOSMOS_CATALOG = {
       "name": "Бачи Micro",
       "sku": "594 бачи микро",
       "unit": "шт.",
-      "retail": 7000
+      "retail": 7000,
+      "image": "l-594-e137407b.webp"
     },
     {
       "id": "157",
@@ -2512,7 +2545,8 @@ const KOSMOS_CATALOG = {
       "name": "Блок питания iPhone Люкс",
       "sku": "606 айфон голова люкс",
       "unit": "шт.",
-      "retail": 35000
+      "retail": 35000,
+      "image": "l-606-762a5f63.webp"
     },
     {
       "id": "96",
@@ -2520,7 +2554,8 @@ const KOSMOS_CATALOG = {
       "name": "AirPods",
       "sku": "607 Аирподс",
       "unit": "шт.",
-      "retail": 80000
+      "retail": 80000,
+      "image": "l-607-08e678dd.webp"
     },
     {
       "id": "608",
@@ -2528,7 +2563,8 @@ const KOSMOS_CATALOG = {
       "name": "AirPods без вакуумных насадок",
       "sku": "608 аирподс без ваккум",
       "unit": "шт.",
-      "retail": 80000
+      "retail": 80000,
+      "image": "l-608-5e6a436d.webp"
     },
     {
       "id": "97",
@@ -2553,7 +2589,8 @@ const KOSMOS_CATALOG = {
       "name": "Повербанк беспроводной",
       "sku": "611 повербанк безпроводной",
       "unit": "шт.",
-      "retail": 120000
+      "retail": 120000,
+      "image": "l-611-9933013e.webp"
     },
     {
       "id": "248",
@@ -2684,7 +2721,8 @@ const KOSMOS_CATALOG = {
       "name": "AirPods Hoco",
       "sku": "625 аир подс хоко",
       "unit": "шт.",
-      "retail": 90000
+      "retail": 90000,
+      "image": "l-625-6006afbf.webp"
     },
     {
       "id": "30",
@@ -2847,7 +2885,8 @@ const KOSMOS_CATALOG = {
       "name": "Пакет «Клубника», жёлтый",
       "sku": "644 клубника желтый",
       "unit": "шт.",
-      "retail": 12000
+      "retail": 12000,
+      "image": "l-644-ad1e5bd1.webp"
     },
     {
       "id": "645",
@@ -2855,7 +2894,8 @@ const KOSMOS_CATALOG = {
       "name": "Пакет «Бочка», цветной",
       "sku": "645 бочка цв",
       "unit": "шт.",
-      "retail": 18000
+      "retail": 18000,
+      "image": "l-645-c5aa8c63.webp"
     },
     {
       "id": "42",
@@ -2919,7 +2959,8 @@ const KOSMOS_CATALOG = {
       "name": "Назар без вкуса",
       "sku": "652 назар безвкус",
       "unit": "шт.",
-      "retail": 30000
+      "retail": 30000,
+      "image": "l-652-4019bf98.webp"
     },
     {
       "id": "92",
@@ -2967,7 +3008,8 @@ const KOSMOS_CATALOG = {
       "name": "Пакет М, цветной",
       "sku": "657 м пакет цв",
       "unit": "шт.",
-      "retail": 7500
+      "retail": 7500,
+      "image": "l-657-fe59d7d3.webp"
     },
     {
       "id": "76",
@@ -3155,7 +3197,8 @@ const KOSMOS_CATALOG = {
       "name": "Батарейка 12-20",
       "sku": "680 Батарейка 12-20",
       "unit": "шт.",
-      "retail": 7000
+      "retail": 7000,
+      "image": "l-680-6a0ce792.webp"
     },
     {
       "id": "681",
@@ -3287,7 +3330,8 @@ const KOSMOS_CATALOG = {
       "name": "Спираль для печки дорогая",
       "sku": "695 спирал для печки дорогой",
       "unit": "шт.",
-      "retail": 8000
+      "retail": 8000,
+      "image": "l-695-d039484f.webp"
     },
     {
       "id": "696",
